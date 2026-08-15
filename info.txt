@@ -1,0 +1,3 @@
+Hello my dear friedns, i'm gonna write file in python
+This is the 2nd line
+and this the 3rd line
